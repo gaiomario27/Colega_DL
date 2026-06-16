@@ -86,3 +86,12 @@ strong{
     color:#FFD700;
     font-weight:bold;
 }
+
+.mapa-angola{
+    width:150px !important;
+    height:auto !important;
+}
+
+a{
+    text-decoration: none;
+}
